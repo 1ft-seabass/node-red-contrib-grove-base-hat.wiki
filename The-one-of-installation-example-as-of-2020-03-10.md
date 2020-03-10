@@ -16,8 +16,7 @@ And this environment around
 
 ![image](https://i.gyazo.com/62d39bd7951f4c0bb015f09b4f5b3cef.png)
 
-Raspberry Pi Downloads - Software for the Raspberry Pi
-https://www.raspberrypi.org/downloads/
+[Raspberry Pi Downloads \- Software for the Raspberry Pi](https://www.raspberrypi.org/downloads/)
 
 The Raspberry Pi image installation choosed "Raspberry Pi Imager" this time. This software is released recently. Read the detail usage refered to [here official article](https://www.raspberrypi.org/blog/raspberry-pi-imager-imaging-utility/).
 
