@@ -6,7 +6,20 @@ The article about  a installation example as of 2020/3/10.
 * Raspbian image (Release date: 2020-02-13)
 * Raspberry Pi Imager
 
+And this environment around
+
+* Windows 10
+* A general SD Card reader/writer
+* A general SD Card 16GB
+
 ## Installing Raspbian to formatted SD card using Raspberry Pi Imager
+
+![image](https://i.gyazo.com/62d39bd7951f4c0bb015f09b4f5b3cef.png)
+
+Raspberry Pi Downloads - Software for the Raspberry Pi
+https://www.raspberrypi.org/downloads/
+
+The Raspberry Pi image installation choosed "Raspberry Pi Imager" this time. This software is released recently. Read the detail usage refered to [here official article](https://www.raspberrypi.org/blog/raspberry-pi-imager-imaging-utility/).
 
 ![image](https://i.gyazo.com/37598623f9970d2549cfed0ce36338c5.png)
 
@@ -113,7 +126,7 @@ This check comfirmed that Grove Base Hat libraries are working.
 
 ![image](https://i.gyazo.com/50cac47e4d53933681312ba52c537847.png)
 
-Launch Node-RED.
+Launch Node-RED. The current version is v1.0.4.
 
 ![image](https://i.gyazo.com/c12b7845e1fa8feb0d61dd7c44ec3b69.png)
 
