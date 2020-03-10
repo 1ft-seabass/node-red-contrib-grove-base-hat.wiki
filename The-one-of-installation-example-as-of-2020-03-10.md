@@ -101,7 +101,7 @@ grove_led 5
 
 Execute the bash command to python Grove Base Hat library.
 
-[![Image from Gyazo](https://i.gyazo.com/730a4204523fa423ce640784710241a0.gif)](https://gyazo.com/730a4204523fa423ce640784710241a0)
+![image](https://github.com/1ft-seabass/node-red-contrib-grove-base-hat/blob/master/images/wiki/The-one-of-installation-example-as-of-2020-03-10/movie01.gif)
 
 Grove LED will work like this. the terminal will respond "Hat Name = 'Grove Base Hat RPi'".
 
@@ -143,7 +143,7 @@ Don't forget deploy.
 
 Click 1 and 0 inject nodes alternately.
 
-[![Image from Gyazo](https://i.gyazo.com/cf8c92e9d4a153a88f8b3c04d971591f.gif)](https://gyazo.com/cf8c92e9d4a153a88f8b3c04d971591f)
+![image](https://github.com/1ft-seabass/node-red-contrib-grove-base-hat/blob/master/images/wiki/The-one-of-installation-example-as-of-2020-03-10/movie03.gif)
 
 Grove LED will work like this. It sync with that click operations.
 
