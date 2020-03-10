@@ -65,7 +65,7 @@ https://nodered.org/docs/getting-started/raspberrypi
 
 ![image](https://i.gyazo.com/3354381ae0d5ff0fcc1661739dc35dcb.png)
 
-### Reboot
+### Shutdown for setting
 
 ```
 sudo shutdown -h now
