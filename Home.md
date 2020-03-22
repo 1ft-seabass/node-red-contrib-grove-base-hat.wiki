@@ -10,4 +10,4 @@ Here is the node-red-contrib-grove-base-hat wiki!
 
 ## Addition
 
-* []()
+* [the-one-of-installation-example-as-of-2020-03-10](the-one-of-installation-example-as-of-2020-03-10)
